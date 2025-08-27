@@ -52,8 +52,8 @@ const Events = () => {
           </motion.div>
           <motion.div variants={itemVariants}>
             <EventCard 
-              date="Quartas-feiras, 19h30"
-              title="Estudo Bíblico"
+              date="Seg a Sex, 07h30 - 09h30, 10h30 - 12h00, 13h30 - 15h00, 15h30 - 17h00, 19h30 - 21h00"
+              title="Sala de Oração"
               description="Aprofunde seu conhecimento nas Escrituras em um ambiente de aprendizado e comunhão."
             />
           </motion.div>
