@@ -43,13 +43,13 @@ const Hero = () => {
           className="text-5xl md:text-6xl font-bold leading-tight mb-4"
           variants={itemVariants}
         >
-          Bem-vindo à Igreja Rhizoma
+          Bem-vindo à RHIZOMA Church
         </motion.h1>
         <motion.p 
           className="text-lg md:text-xl text-rhizoma-gold mb-8 max-w-2xl"
           variants={itemVariants}
         >
-          Um lugar de comunidade, fé e propósito, onde todos são bem-vindos para crescer e pertencer.
+          PROPAGAR - DISCIPULAR - ENRAIZAR - MANIFESTAR
         </motion.p>
         <Link 
           href="#contato"

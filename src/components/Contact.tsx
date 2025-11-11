@@ -48,34 +48,33 @@ const Contact = () => {
               <h3 className="text-xl font-semibold text-rhizoma-green flex items-center gap-3">
                 <span className="text-2xl">📍</span> Endereço
               </h3>
-              <p className="text-gray-700 mt-1">Rua das Flores, 123<br/>Bairro Central, Cidade Exemplo, BR</p>
+              <p className="text-gray-700 mt-1"> Avenida Governador Ivo Silveira <br/>Capoeiras - Florianópolis, BR</p>
             </motion.div>
             <motion.div variants={itemVariants} whileHover={{ scale: 1.02 }} transition={{ type: "spring", stiffness: 400, damping: 10 } as Transition}>
               <h3 className="text-xl font-semibold text-rhizoma-green flex items-center gap-3">
                 <span className="text-2xl">📧</span> E-mail
               </h3>
-              <p className="text-gray-700 mt-1">contato@rhizoma.org</p>
+              <p className="text-gray-700 mt-1">contato@rhizoma.com</p>
             </motion.div>
             <motion.div variants={itemVariants} whileHover={{ scale: 1.02 }} transition={{ type: "spring", stiffness: 400, damping: 10 } as Transition}>
               <h3 className="text-xl font-semibold text-rhizoma-green flex items-center gap-3">
                 <span className="text-2xl">📞</span> Telefone
               </h3>
-              <p className="text-gray-700 mt-1">(11) 98765-4321</p>
-            </motion.div>
-            <motion.div variants={itemVariants} whileHover={{ scale: 1.02 }} transition={{ type: "spring", stiffness: 400, damping: 10 } as Transition}>
-              <h3 className="text-xl font-semibold text-rhizoma-green flex items-center gap-3">
-                <span className="text-2xl">⏰</span> Horários
-              </h3>
-              <p className="text-gray-700 mt-1">
-                <strong>Cultos de Domingo:</strong> 10h e 18h<br/>
-                <strong>Estudo Bíblico:</strong> Quartas-feiras às 19h30
-              </p>
+              <p className="text-gray-700 mt-1">(11) 94805-2799</p>
             </motion.div>
           </div>
 
           {/* Coluna do Mapa */}
-          <motion.div variants={itemVariants} className="w-full h-80 bg-gray-200 rounded-lg flex items-center justify-center">
-            <p className="text-gray-500">Carregando mapa...</p>
+          <motion.div variants={itemVariants} className="w-full h-80 rounded-lg overflow-hidden shadow-lg">
+            <iframe
+              title="Localização da Rhizoma Church"
+              src="https://maps.google.com/maps?q=Avenida%20Governador%20Ivo%20Silveira%20Capoeiras%20Florianopolis&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              className="w-full h-full"
+              style={{ border: 0 }}
+              allowFullScreen={false}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
           </motion.div>
         </motion.div>
       </div>

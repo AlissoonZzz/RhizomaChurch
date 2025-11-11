@@ -46,13 +46,13 @@ const AboutUs = () => {
           <motion.div variants={itemVariants}>
             <h3 className="text-2xl font-semibold text-rhizoma-green mb-3">Nossa Missão</h3>
             <p className="text-gray-700 leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+              Propagar o Evangelho do Reino, formando discípulos enraizados na Palavra e capacitando-os a manifestar o Reino de Deus na sociedade.
             </p>
           </motion.div>
           <motion.div variants={itemVariantsRight}>
             <h3 className="text-2xl font-semibold text-rhizoma-green mb-3">Nossa Visão</h3>
             <p className="text-gray-700 leading-relaxed">
-              Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+              Expandir o impacto do Reino do Evangelho para além do local, influenciando culturas, fortalecendo famílias, promovendo justiça social e estabelecendo o Reino de Deus de maneira sustentável.
             </p>
           </motion.div>
         </motion.div>
